@@ -15,9 +15,10 @@
 
 ***
 Code and Documentation
-* [OptiKey]()
-* [OptiKeyLite]()
 * [Icon Based Communicator]()
+* [OptiKeyLite]()
+* [OptiKey]()
+
 * [Documentation]()
 
 ***
