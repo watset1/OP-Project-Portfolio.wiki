@@ -2,7 +2,4 @@
 
 [Personal Story](https://github.com/watset1/OP-Project-Portfolio/wiki/Personal-Story)
 
-***
-[Interesting Code Problems and Solutions](https://github.com/watset1/OP-Project-Portfolio/wiki/Interesting-Code-Problems-and-Solutions)
-
-***
+### [Interesting Code Problems and Solutions](https://github.com/watset1/OP-Project-Portfolio/wiki/Interesting-Code-Problems-and-Solutions)
