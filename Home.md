@@ -18,7 +18,6 @@ Code and Documentation
 * [Icon Based Communicator]()
 * [OptiKeyLite]()
 * [OptiKey]()
-
 * [Documentation]()
 
 ***
