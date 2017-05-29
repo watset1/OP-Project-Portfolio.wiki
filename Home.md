@@ -10,7 +10,7 @@
 ***
 
 [Interesting Code Problems and Solutions](https://github.com/watset1/OP-Project-Portfolio/wiki/Interesting-Code-Problems-and-Solutions)
-* [Displaying Images in OptiKey](###Displaying-Images-In-OptiKey)
+* [Displaying Images in OptiKey](https://github.com/watset1/OP-Project-Portfolio/wiki/Interesting-Code-Problems-and-Solutions###Displaying-Images-In-OptiKey)
 
 ***
 
