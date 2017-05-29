@@ -3,4 +3,4 @@
 Interesting Code Problems and Solutions
 
 ***
-[[Displaying Images in OptiKey|optikey-images]]
+## Displaying Images in OptiKey
