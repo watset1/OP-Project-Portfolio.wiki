@@ -15,10 +15,10 @@
 
 ***
 Code and Documentation
-* [Icon Based Communicator]()
-* [OptiKeyLite]()
-* [OptiKey]()
-* [Documentation]()
+* [Icon Based Communicator](https://github.com/accessibilitysoftwarehub/iconBasedCommunicator)
+* [OptiKeyLite](https://github.com/accessibilitysoftwarehub/OptiKeyLite)
+* [OptiKey](https://github.com/OptiKey/OptiKey)
+* [Documentation](https://github.com/accessibilitysoftwarehub/iconBasedCommunicator/wiki/Development-Docs)
 
 ***
 
