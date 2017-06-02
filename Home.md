@@ -18,15 +18,16 @@
 * [Maximising and Normalising Window](https://github.com/watset1/OP-Project-Portfolio/wiki/Interesting-Code-Problems-and-Solutions#maximising-and-normalising-window)
 
 ***
+
+[Evidence of Contribution](https://github.com/watset1/OP-Project-Portfolio/wiki/Evidence-of-Contribution)
+* [Trello Board](https://github.com/watset1/OP-Project-Portfolio/wiki/Evidence-of-Contribution#trello-board)
+* [Github](https://github.com/watset1/OP-Project-Portfolio/wiki/Evidence-of-Contribution#github)
+***
+
 Code and Documentation
 * [Icon Based Communicator](https://github.com/accessibilitysoftwarehub/iconBasedCommunicator)
 * [OptiKeyLite](https://github.com/accessibilitysoftwarehub/OptiKeyLite)
 * [OptiKey](https://github.com/OptiKey/OptiKey)
 * [Documentation](https://github.com/accessibilitysoftwarehub/iconBasedCommunicator/wiki/Development-Docs)
 
-***
-
-[Evidence of Contribution](https://github.com/watset1/OP-Project-Portfolio/wiki/Evidence-of-Contribution)
-* [Trello Board](https://github.com/watset1/OP-Project-Portfolio/wiki/Evidence-of-Contribution#trello-board)
-* [Github](https://github.com/watset1/OP-Project-Portfolio/wiki/Evidence-of-Contribution#github)
 ***
