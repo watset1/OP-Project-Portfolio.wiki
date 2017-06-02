@@ -4,6 +4,9 @@
 ### Emerson Watson - Project Porfolio
 
 ***
+![Main Screen Screenshot](https://github.com/watset1/OP-Project-Portfolio/blob/master/Images/iconscreen.PNG)
+
+***
 
 [Personal Story](https://github.com/watset1/OP-Project-Portfolio/wiki/Personal-Story)
 
