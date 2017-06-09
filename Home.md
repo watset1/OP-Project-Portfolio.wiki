@@ -13,9 +13,9 @@
 ***
 
 [Interesting Code Problems and Solutions](https://github.com/watset1/OP-Project-Portfolio/wiki/Interesting-Code-Problems-and-Solutions)
-* [Displaying Images in OptiKey](https://github.com/watset1/OP-Project-Portfolio/wiki/Interesting-Code-Problems-and-Solutions#displaying-images-in-optikey)
-* [Adding Icons as a Language in OptiKey](https://github.com/watset1/OP-Project-Portfolio/wiki/Interesting-Code-Problems-and-Solutions#adding-icons-as-a-language-in-optikey)
-* [Maximising and Normalising Window](https://github.com/watset1/OP-Project-Portfolio/wiki/Interesting-Code-Problems-and-Solutions#maximising-and-normalising-window)
+* [Displaying Images in OptiKey](https://github.com/accessibilitysoftwarehub/iconBasedCommunicator/wiki/Development-Docs#image-binding)
+* [Adding Keyboard to OptiKey](https://github.com/accessibilitysoftwarehub/iconBasedCommunicator/wiki/Development-Docs#creating-new-keyboard)
+* [Adding Icons as a Language in OptiKey](https://github.com/accessibilitysoftwarehub/iconBasedCommunicator/wiki/Development-Docs#adding-a-language)
 
 ***
 
