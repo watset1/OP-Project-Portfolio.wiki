@@ -5,7 +5,7 @@
 
 ***
 ![Main Screen Screenshot](https://github.com/watset1/OP-Project-Portfolio/blob/master/Images/iconscreen.PNG)
-[Download Installer](https://github.com/accessibilitysoftwarehub/iconBasedCommunicator/releases/latest)
+[Download Installer](https://github.com/accessibilitysoftwarehub/iconBasedCommunicator/releases/latest/download/setup.exe)
 ***
 
 [Personal Story](https://github.com/watset1/OP-Project-Portfolio/wiki/Personal-Story)
